@@ -18,8 +18,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
-      VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+      VITE_SUPABASE_URL: https://umsjneuildbgxskviypa.supabase.co
+      VITE_SUPABASE_PUBLISHABLE_KEY: sb_publishable_zb_bKOeOiDwsIc5OYcU46Q_6tUE2yxF
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -27,7 +27,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
       - name: Install dependencies
         run: npm install
       - name: Build
